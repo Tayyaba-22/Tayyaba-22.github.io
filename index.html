@@ -129,6 +129,13 @@
   .scope{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
   .scope small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600;margin-bottom:8px}
 
+  .featured{grid-column:1/-1;border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:linear-gradient(135deg,var(--accent-soft),var(--surface) 55%)}
+  .star{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#b45309;background:#fff4e0;padding:4px 10px;border-radius:999px}
+  [data-theme="dark"] .star{background:#3a2a10;color:#fbbf5a}
+  .feat-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:24px;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+  .feat-grid small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600;margin-bottom:8px}
+  .feat-grid .chips{margin-top:0}
+
   /* bug report sample */
   .bug{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
   .bug-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 24px;border-bottom:1px solid var(--line);flex-wrap:wrap}
@@ -179,7 +186,7 @@
     .nav-links a:last-child{border-bottom:0}
     .menu-btn{display:grid}
     .hide-sm{display:none}
-    .skills-grid,.projects,.bug-body{grid-template-columns:1fr}
+    .skills-grid,.projects,.bug-body,.feat-grid{grid-template-columns:1fr}
     .bug-col+.bug-col{border-left:0;border-top:1px solid var(--line)}
     .process{grid-template-columns:repeat(2,1fr)}
     .contact{padding:32px 24px}
@@ -266,7 +273,7 @@
       <div class="reveal">
         <p class="eyebrow">About me</p>
         <h2>I look for the defects users would hit first.</h2>
-        <p>I am a Junior SQA Engineer at <strong>Ninjas Code</strong> in Islamabad. I test customer, store, rider and admin apps, both single-vendor and multivendor. I turn requirements and user stories into clear test cases, decide what to test first based on business risk, and report defects with steps, evidence and severity so developers can reproduce and fix them quickly.</p>
+        <p>I am a Junior SQA Engineer at <strong>Ninjas Code</strong> in Islamabad. My main project is <strong>SIPP</strong>, a food delivery platform, where I am the lead tester for its customer, store, rider and admin apps. I have also tested the <strong>EatMile</strong> and <strong>Enatega</strong> food delivery apps, along with booking and web platforms. I turn requirements and user stories into clear test cases, decide what to test first based on business risk, and report defects with steps, evidence and severity so developers can reproduce and fix them quickly.</p>
         <p>I work closely with engineering, product and design teams to clarify requirements, verify fixes and support releases. I am also building my automation skills with <strong>Playwright</strong> to reduce repetitive manual regression work.</p>
       </div>
       <div class="checks reveal">
@@ -337,6 +344,7 @@
           <div class="job-head"><h3>Junior Software Quality Assurance Engineer</h3><span class="date">Nov 2024 – Present</span></div>
           <div class="company">Ninjas Code · Islamabad</div>
           <ul>
+            <li>Lead tester on <strong>SIPP</strong>, a food delivery platform, covering its customer, store, rider and admin applications.</li>
             <li>Own release validation across customer, store, rider, admin, single-vendor and multivendor applications.</li>
             <li>Tested about 20 mobile apps and 10 web apps with their admin panels on Android, iOS and responsive web.</li>
             <li>Convert requirements and user stories into test cases and checklists covering positive, negative, boundary, validation and cross-platform scenarios.</li>
@@ -356,7 +364,7 @@
     <div class="wrap">
       <p class="eyebrow">Selected product testing</p>
       <h2>Products I've tested</h2>
-      <p class="sub">Production platforms where I owned testing across apps and admin panels.</p>
+      <p class="sub">Live products where I was responsible for testing the apps and admin panels.</p>
       <div class="projects">
         <div class="card featured reveal">
           <div class="proj-top"><div><span class="star">★ Major project</span><h3 style="font-size:24px;margin-top:8px">SIPP</h3></div><span class="tag">Food Delivery</span></div>
